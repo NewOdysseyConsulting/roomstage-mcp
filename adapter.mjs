@@ -7,7 +7,7 @@ const write = ['request_upload', 'stage_images', 'declutter_images',
 
 export function createAdapter(client, { allowEdits = false } = {}) {
   const allowed = new Set(allowEdits ? [...read, ...write] : read);
-  const server = new Server({ name: 'roomstage', version: '1.0.2' }, {
+  const server = new Server({ name: 'roomstage', version: '1.0.3' }, {
     capabilities: { tools: {} },
     instructions: 'Use only authorised photos. Estimate costs and confirm before editing. Obtain explicit approval before publishing a gallery.'
   });

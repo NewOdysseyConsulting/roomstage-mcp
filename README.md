@@ -21,6 +21,17 @@ For clients that support Streamable HTTP and OAuth, add the following remote ser
 }
 ```
 
+### Discovery and permissions
+
+The hosted endpoint accepts anonymous `initialize`, `notifications/initialized`, `ping` and `tools/list` messages. The catalogue contains descriptions, argument schemas and OAuth requirements. No account-specific data is included. Send one JSON-RPC message per request. Anonymous requests are limited to 90 per minute per IP per server instance.
+
+Every `tools/call` requires a valid bearer token, including style browsing and cost estimates. If your client connects without a prompt, the first tool call can trigger OAuth. Clients that do not handle authentication on first use may need an explicit sign-in. A 401 response includes the protected resource metadata URL. The required scope is listed in each tool’s `_meta.securitySchemes`.
+
+- `staging:read` permits styles, estimates and access to your jobs.
+- `staging:spend` also permits uploads, credit-consuming edits and gallery creation or publishing.
+
+Run `npm run check:discovery` to verify the public catalogue and an unauthenticated read challenge. This check sends no credentials, photos or editing requests.
+
 Choose view-only access for estimates, styles and job history. An example request is “What styles are available and how many credits would three vacant rooms need? Do not edit them.”
 
 ## Local stdio adapter
