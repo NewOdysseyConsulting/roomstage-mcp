@@ -13,7 +13,7 @@ if (args.length > 1 || (args.length && args[0] !== '--allow-edits')) {
 }
 const allowEdits = args.includes('--allow-edits');
 const scope = allowEdits ? 'staging:read staging:spend' : 'staging:read';
-const client = new Client({ name: 'roomstage-stdio', version: '1.0.1' });
+const client = new Client({ name: 'roomstage-stdio', version: '1.0.2' });
 const transport = new StdioClientTransport({
   command: process.execPath,
   args: [

@@ -3,7 +3,7 @@
   "name": "ai.roomstage/staging",
   "title": "RoomStage",
   "description": "Virtually stage, declutter and restyle real estate photos. Estimate credits and share galleries.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "websiteUrl": "https://www.roomstage.ai/integrations/claude",
   "remotes": [
     {
