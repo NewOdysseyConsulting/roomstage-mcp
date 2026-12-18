@@ -1,0 +1,10 @@
+{
+  "name": "roomstage-mcp",
+  "private": true,
+  "version": "1.0.1",
+  "description": "RoomStage MCP server adapter for stdio clients",
+  "type": "module",
+  "engines": { "node": ">=22.14" },
+  "scripts": { "start": "node server.mjs", "test": "node --test" },
+  "dependencies": { "@modelcontextprotocol/sdk": "1.32.3", "mcp-remote": "0.19.0" }
+}

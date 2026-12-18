@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.roomstage/staging",
+  "title": "RoomStage",
+  "description": "Virtually stage, declutter and restyle real estate photos. Estimate credits and share galleries.",
+  "version": "1.0.1",
+  "websiteUrl": "https://www.roomstage.ai/integrations/claude",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.roomstage.ai/mcp"
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://www.roomstage.ai/icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "repository": {
+    "source": "github",
+    "url": "https://github.com/NewOdysseyConsulting/roomstage-mcp"
+  }
+}
