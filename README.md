@@ -1,5 +1,7 @@
 # RoomStage MCP
 
+[![mcptry](https://mcptry.com/badge/ai.roomstage/staging)](https://mcptry.com/servers/ai.roomstage/staging)
+
 [RoomStage](https://www.roomstage.ai/) helps property professionals stage vacant rooms, remove furniture, restyle furnished spaces and review listing photos. This repository contains the official registry manifest and the source for a local MCP server that connects stdio clients to RoomStage. The hosted API and image processing backend are private.
 
 [Setup guide](https://www.roomstage.ai/integrations/claude) · [Registry](https://registry.modelcontextprotocol.io/v0.1/servers/ai.roomstage%2Fstaging/versions/latest) · [Service status](https://mcptry.com/servers/ai.roomstage/staging)
